@@ -1,0 +1,18 @@
+[project]
+name = "rx"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "duckdb>=2.0.1",
+    "httpx>=0.28.1",
+    "pyarrow>=26.0.1",
+]
+
+[project.scripts]
+rx = "rx:main"
+
+[build-system]
+requires = ["uv_build>=0.12.6,<0.13.0"]
+build-backend = "uv_build"

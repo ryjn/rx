@@ -1,0 +1,26 @@
+# Data and databases
+data/
+*.duckdb
+*.duckdb.wal
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+
+# Tool caches and local env
+.env
+.env.*
+.pytest_cache
+.ruff_cache/
+.mypy_cache/
+
+# OS
+.DS_Store
+
+# Agent instructions (local only)
+AGENTS.md
+CLAUDE.md
