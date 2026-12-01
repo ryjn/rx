@@ -11,6 +11,9 @@ dist/
 build/
 .venv/
 
+# Rust
+target/
+
 # Tool caches and local env
 .env
 .env.*
@@ -24,3 +27,6 @@ build/
 # Agent instructions (local only)
 AGENTS.md
 CLAUDE.md
+
+# Misc
+.obsidian/
